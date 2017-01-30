@@ -2,8 +2,12 @@ Before you start with the configuration. i suggest to watch the video below (Wha
 
 [LDAP - what is it?](https://www.youtube.com/watch?v=GSP2Xzl6ncc)
 
-following here another link that will explain in details how to configure your sever and client in CentOS:
+following, some links that will explain in details how to configure your sever and client in CentOS:
 
 [LDAP- Conf](https://www.youtube.com/watch?v=sj7yX-Amj5Q)
 
 ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxKLbhVBFSId0cilawRrAcqojakeZ0zv8uBsFp4SPL-d2tB_Vu) 
+
+[](http://www.itzgeek.com/how-tos/linux/centos-how-tos/install-configure-phpldapadmin-centos-7-ubuntu-16-04.html)
+
+[](http://www.itzgeek.com/how-tos/linux/centos-how-tos/step-step-openldap-server-configuration-centos-7-rhel-7.html)
