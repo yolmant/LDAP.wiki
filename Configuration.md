@@ -8,6 +8,6 @@ following, some links that will explain in details how to configure your sever a
 
 ![](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxKLbhVBFSId0cilawRrAcqojakeZ0zv8uBsFp4SPL-d2tB_Vu) 
 
-[](http://www.itzgeek.com/how-tos/linux/centos-how-tos/install-configure-phpldapadmin-centos-7-ubuntu-16-04.html)
+[basic configuration](http://www.itzgeek.com/how-tos/linux/centos-how-tos/install-configure-phpldapadmin-centos-7-ubuntu-16-04.html)
 
-[](http://www.itzgeek.com/how-tos/linux/centos-how-tos/step-step-openldap-server-configuration-centos-7-rhel-7.html)
+[Configure using ldif files](http://www.itzgeek.com/how-tos/linux/centos-how-tos/step-step-openldap-server-configuration-centos-7-rhel-7.html)
